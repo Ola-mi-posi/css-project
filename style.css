@@ -1,0 +1,104 @@
+*{
+    box-sizing: border-box;
+    margin: 1px;
+    padding: 1px;
+    font-family: sans-serif;
+}
+
+h1{
+    text-transform: capitalize;
+    letter-spacing: 3px;
+    position: relative;
+    float: top;
+}
+
+.container{
+    display: grid;
+    background-color: #f3ededc5;
+    padding: 20px;
+    gap: 50px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.card img:hover{
+    transform: scale(1.40);
+}
+
+.card{
+    border: 10px solid white;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    width: 200px;
+    height: auto;
+    
+}
+
+.card img{ 
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    
+} 
+
+.card h3{
+       font-size: 16px;
+    text-decoration-thickness: bold;
+}
+
+.card p{
+    color: gray;
+    font-size: 14px;
+}
+
+.card p.pp{
+    text-decoration: line-through;
+}
+
+.card p.ps{
+    color: blue;
+}
+
+.card h3.hs{
+     width: 2opx;
+     height: auto;
+     background-color: rgb(93, 93, 228);
+     text-align: start;
+}
+
+.main-1{
+    display: flex;
+     position: fixed;
+     top: 5px;
+     left: 1000px;
+     font-size: small;
+     text-transform: capitalize;
+     color: grey;
+}
+
+.main-2{
+    display: flex;
+     position: fixed;
+     top: 28px;
+     left: 1000px;
+     font-size:small;
+}
+
+.card .badge {
+  position: relative;
+  top: 0px;
+  /* left: 1%; */
+  right: 10%;
+  background-color: blue ;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 4px;
+  display: flex;
+  width: 50px;
+}
+
+    
